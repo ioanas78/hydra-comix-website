@@ -38,4 +38,4 @@
 ## Content still missing on the site
 - [ ] Author portrait photo on `about.html` (currently an emoji placeholder)
 - [ ] `all-about-country-balls.txt` — content not yet written
-- [ ] French, German, and Romanian translations (`translations/fr.json`, `de.json`, `ro.json`)
+- [ ] Translations for IT, ES, FR, DE, DA, NO, FI, SV — fill the language columns in `Website-multilanguage-translations.xlsx` (Site Text sheet), then `python build.py`

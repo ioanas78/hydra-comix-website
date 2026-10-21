@@ -1,9 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.hydra-comix.com/</loc>
-    <lastmod>2026-04-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/" />
+    <lastmod>2026-10-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -12,37 +23,1075 @@
     </image:image>
     <image:image>
       <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-coloring-book-cover.jpg</image:loc>
-      <image:title>Colour the World: A Countryball Adventure coloring book cover</image:title>
+      <image:title>Country Balls Coloring Book cover</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-cover.jpg</image:loc>
-      <image:title>Country Balls comic book cover</image:title>
+      <image:title>Country Balls cover</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-return-cover.jpg</image:loc>
-      <image:title>Country Balls Return comic book cover</image:title>
+      <image:title>Country Balls Return cover</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-heroes-cover.jpg</image:loc>
-      <image:title>Country Balls Heroes comic book cover</image:title>
+      <image:title>Country Balls Heroes cover</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
-      <image:title>Country Balls Golden Era comic book cover</image:title>
+      <image:title>Country Balls Golden Era cover</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-mania-cover.jpg</image:loc>
-      <image:title>Country Balls Mania comic book cover</image:title>
+      <image:title>Country Balls Mania cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-titans-cover.jpg</image:loc>
+      <image:title>Country Balls Titans cover</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books for kids</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-coloring-book-it-cover.jpg</image:loc>
+      <image:title>Libro da Colorare Countryball cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-cover.jpg</image:loc>
+      <image:title>Country Balls cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-return-cover.jpg</image:loc>
+      <image:title>Country Balls Return cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-heroes-cover.jpg</image:loc>
+      <image:title>Country Balls Heroes cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-mania-cover.jpg</image:loc>
+      <image:title>Country Balls Mania cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-titans-cover.jpg</image:loc>
+      <image:title>Country Balls Titans cover</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books for kids</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-coloring-book-es-cover.jpg</image:loc>
+      <image:title>Libro de Colorear Countryball cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-cover.jpg</image:loc>
+      <image:title>Country Balls cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-return-cover.jpg</image:loc>
+      <image:title>Country Balls Return cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-heroes-cover.jpg</image:loc>
+      <image:title>Country Balls Heroes cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-mania-cover.jpg</image:loc>
+      <image:title>Country Balls Mania cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-titans-cover.jpg</image:loc>
+      <image:title>Country Balls Titans cover</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books for kids</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-coloring-book-fr-cover.jpg</image:loc>
+      <image:title>Livre de Coloriage Countryball cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-cover.jpg</image:loc>
+      <image:title>Country Balls cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-return-cover.jpg</image:loc>
+      <image:title>Country Balls Return cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-heroes-cover.jpg</image:loc>
+      <image:title>Country Balls Heroes cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-mania-cover.jpg</image:loc>
+      <image:title>Country Balls Mania cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-titans-cover.jpg</image:loc>
+      <image:title>Country Balls Titans cover</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books for kids</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-coloring-book-de-cover.jpg</image:loc>
+      <image:title>Countryball-Malbuch cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-cover.jpg</image:loc>
+      <image:title>Country Balls cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-return-cover.jpg</image:loc>
+      <image:title>Country Balls Return cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-heroes-cover.jpg</image:loc>
+      <image:title>Country Balls Heroes cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-mania-cover.jpg</image:loc>
+      <image:title>Country Balls Mania cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-titans-cover.jpg</image:loc>
+      <image:title>Country Balls Titans cover</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/da/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books for kids</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-coloring-book-da-cover.jpg</image:loc>
+      <image:title>Countryball-malebog cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-cover.jpg</image:loc>
+      <image:title>Country Balls cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-return-cover.jpg</image:loc>
+      <image:title>Country Balls Return cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-heroes-cover.jpg</image:loc>
+      <image:title>Country Balls Heroes cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-mania-cover.jpg</image:loc>
+      <image:title>Country Balls Mania cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-titans-cover.jpg</image:loc>
+      <image:title>Country Balls Titans cover</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/no/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books for kids</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-coloring-book-no-cover.jpg</image:loc>
+      <image:title>Countryball-fargeleggingsbok cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-cover.jpg</image:loc>
+      <image:title>Country Balls cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-return-cover.jpg</image:loc>
+      <image:title>Country Balls Return cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-heroes-cover.jpg</image:loc>
+      <image:title>Country Balls Heroes cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-mania-cover.jpg</image:loc>
+      <image:title>Country Balls Mania cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-titans-cover.jpg</image:loc>
+      <image:title>Country Balls Titans cover</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/fi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books for kids</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-coloring-book-fi-cover.jpg</image:loc>
+      <image:title>Countryball-värityskirja cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-cover.jpg</image:loc>
+      <image:title>Country Balls cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-return-cover.jpg</image:loc>
+      <image:title>Country Balls Return cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-heroes-cover.jpg</image:loc>
+      <image:title>Country Balls Heroes cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-mania-cover.jpg</image:loc>
+      <image:title>Country Balls Mania cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-titans-cover.jpg</image:loc>
+      <image:title>Country Balls Titans cover</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/sv/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books for kids</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-coloring-book-cover.jpg</image:loc>
+      <image:title>Country Balls Coloring Book cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-cover.jpg</image:loc>
+      <image:title>Country Balls cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-return-cover.jpg</image:loc>
+      <image:title>Country Balls Return cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-heroes-cover.jpg</image:loc>
+      <image:title>Country Balls Heroes cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-mania-cover.jpg</image:loc>
+      <image:title>Country Balls Mania cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-titans-cover.jpg</image:loc>
+      <image:title>Country Balls Titans cover</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.hydra-comix.com/golden-era.html</loc>
-    <lastmod>2026-04-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/golden-era.html" />
+    <lastmod>2026-10-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
-      <image:title>Country Balls Golden Era comic book cover</image:title>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-01.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 1 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-02.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 2 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-03.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 3 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-04.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 4 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-05.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 5 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-06.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 6 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-07.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 7 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-08.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 8 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-09.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 9 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-10.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 10 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-11.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 11 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-12.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 12 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-13.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 13 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-14.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 14 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-15.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 15 preview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/it/golden-era.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/golden-era.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-01.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 1 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-02.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 2 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-03.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 3 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-04.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 4 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-05.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 5 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-06.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 6 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-07.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 7 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-08.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 8 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-09.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 9 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-10.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 10 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-11.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 11 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-12.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 12 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-13.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 13 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-14.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 14 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-15.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 15 preview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/es/golden-era.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/golden-era.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-01.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 1 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-02.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 2 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-03.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 3 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-04.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 4 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-05.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 5 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-06.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 6 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-07.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 7 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-08.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 8 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-09.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 9 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-10.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 10 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-11.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 11 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-12.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 12 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-13.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 13 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-14.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 14 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-15.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 15 preview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/fr/golden-era.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/golden-era.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-01.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 1 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-02.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 2 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-03.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 3 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-04.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 4 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-05.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 5 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-06.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 6 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-07.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 7 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-08.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 8 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-09.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 9 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-10.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 10 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-11.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 11 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-12.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 12 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-13.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 13 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-14.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 14 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-15.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 15 preview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/de/golden-era.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/golden-era.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-01.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 1 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-02.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 2 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-03.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 3 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-04.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 4 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-05.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 5 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-06.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 6 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-07.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 7 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-08.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 8 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-09.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 9 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-10.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 10 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-11.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 11 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-12.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 12 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-13.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 13 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-14.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 14 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-15.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 15 preview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/da/golden-era.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/golden-era.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-01.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 1 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-02.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 2 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-03.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 3 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-04.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 4 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-05.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 5 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-06.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 6 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-07.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 7 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-08.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 8 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-09.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 9 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-10.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 10 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-11.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 11 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-12.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 12 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-13.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 13 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-14.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 14 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-15.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 15 preview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/no/golden-era.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/golden-era.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-01.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 1 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-02.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 2 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-03.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 3 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-04.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 4 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-05.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 5 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-06.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 6 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-07.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 7 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-08.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 8 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-09.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 9 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-10.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 10 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-11.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 11 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-12.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 12 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-13.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 13 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-14.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 14 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-15.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 15 preview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/fi/golden-era.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/golden-era.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-01.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 1 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-02.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 2 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-03.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 3 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-04.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 4 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-05.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 5 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-06.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 6 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-07.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 7 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-08.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 8 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-09.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 9 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-10.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 10 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-11.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 11 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-12.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 12 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-13.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 13 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-14.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 14 preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-15.jpg</image:loc>
+      <image:title>Country Balls Golden Era chapter 15 preview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/sv/golden-era.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/golden-era.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/golden-era.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/covers/country-balls-golden-era-cover.jpg</image:loc>
+      <image:title>Country Balls Golden Era cover</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.hydra-comix.com/assets/images/previews/country-balls-golden-era-chapter-01.jpg</image:loc>
@@ -107,7 +1156,177 @@
   </url>
   <url>
     <loc>https://www.hydra-comix.com/about.html</loc>
-    <lastmod>2026-04-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/about.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/about.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/about.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/about.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/about.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/about.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books by David Alexandru</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/it/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/about.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/about.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/about.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/about.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/about.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/about.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books by David Alexandru</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/es/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/about.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/about.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/about.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/about.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/about.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/about.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books by David Alexandru</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/fr/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/about.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/about.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/about.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/about.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/about.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/about.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books by David Alexandru</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/de/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/about.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/about.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/about.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/about.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/about.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/about.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books by David Alexandru</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/da/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/about.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/about.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/about.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/about.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/about.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/about.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books by David Alexandru</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/no/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/about.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/about.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/about.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/about.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/about.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/about.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books by David Alexandru</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/fi/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/about.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/about.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/about.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/about.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/about.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/about.html" />
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.hydra-comix.com/assets/images/social/hydracomix-og.jpg</image:loc>
+      <image:title>HydraComix Country Balls comic books by David Alexandru</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.hydra-comix.com/sv/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hydra-comix.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.hydra-comix.com/it/about.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hydra-comix.com/es/about.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hydra-comix.com/fr/about.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hydra-comix.com/de/about.html" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://www.hydra-comix.com/da/about.html" />
+    <xhtml:link rel="alternate" hreflang="nb" href="https://www.hydra-comix.com/no/about.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hydra-comix.com/fi/about.html" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.hydra-comix.com/sv/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hydra-comix.com/about.html" />
+    <lastmod>2026-10-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>

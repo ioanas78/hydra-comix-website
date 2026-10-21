@@ -193,6 +193,7 @@ button:focus-visible {
 
 .lang-option:hover { background: rgba(255,229,0,0.1); }
 .lang-option.active { color: var(--yellow); }
+a.lang-option { text-decoration: none; }
 
 .lang-option.coming-soon {
   opacity: 0.4;
@@ -430,8 +431,91 @@ button:focus-visible {
 
 .books-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 16px;
+}
+
+/* ── Book categories (Colouring / Comics) ── */
+.books-category { scroll-margin-top: calc(var(--nav-h) + 16px); }
+.books-category + .books-category {
+  margin-top: 56px;
+  padding-top: 40px;
+  border-top: 3px dashed var(--black);
+}
+.books-category .books-header { margin-bottom: 8px; }
+.books-intro {
+  font-size: 0.95rem;
+  color: var(--gray-text);
+  max-width: 720px;
+  margin-bottom: 24px;
+}
+
+/* A category with a single book: one wide card, cover left / text right */
+.books-grid.single { grid-template-columns: minmax(0, 760px); }
+.books-grid.single .book-card { flex-direction: row; }
+.books-grid.single .book-cover {
+  flex: 0 0 240px;
+  border-bottom: 0;
+  border-right: 3px solid var(--black);
+}
+.books-grid.single .book-body { padding: 22px; gap: 14px; }
+.books-grid.single .book-title { font-size: 1.5rem; }
+.books-grid.single .book-desc { font-size: 0.92rem; flex: 0 0 auto; }
+.books-grid.single .edition-flags-label { font-size: 0.8rem; }
+.books-grid.single .edition-flags { gap: 6px; }
+.books-grid.single .edition-flag { font-size: 0.82rem; padding: 5px 8px; }
+.books-grid.single .edition-flag .flag { height: 18px; }
+.books-grid.single .btn-amazon { align-self: flex-start; margin-top: auto; padding-inline: 28px; }
+
+/* "Also available in" flag row on books with translated editions */
+.edition-flags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+.edition-flags-label {
+  width: 100%;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--gray-text);
+}
+.edition-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--black);
+  padding: 4px 6px;
+  border: 2px solid #ddd;
+  text-decoration: none;
+  transition: border-color 0.15s, transform 0.1s;
+}
+a.edition-flag:hover { border-color: var(--black); transform: translateY(-1px); }
+.edition-flag.soon { opacity: 0.4; filter: grayscale(1); cursor: default; }
+
+/* Flag images (emoji flags render as letters on Windows) */
+.flag {
+  height: 15px;
+  width: auto;
+  display: inline-block;
+  vertical-align: middle;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.25);
+}
+.lang-btn .flag { height: 14px; }
+
+/* "English edition" tag on comics shown on a non-English page */
+.edition-tag {
+  align-self: flex-start;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--black);
+  color: var(--yellow);
+  padding: 2px 8px;
 }
 
 /* ── Book Card ── */
@@ -456,9 +540,34 @@ button:focus-visible {
 .book-card.featured:hover {
   box-shadow: var(--shadow-pink-lg);
 }
+/* "Also in Golden Era" ribbon across the bottom of a cover (books that are part of a collection) */
+.collected-ribbon {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--pink);
+  color: var(--white);
+  border-top: 2px solid var(--black);
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  padding: 6px 8px;
+  transition: background 0.15s, color 0.15s;
+}
+.collected-ribbon::after { content: " ➜"; }
+.collected-ribbon:hover { background: var(--yellow); color: var(--black); }
+
+.book-card.is-new .featured-badge {
+  background: var(--yellow);
+  color: var(--black);
+}
 
 .book-cover {
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 424 / 600;   /* the covers' real shape (A-format) — no cropping */
   overflow: hidden;
   border-bottom: 3px solid var(--black);
   position: relative;
@@ -797,6 +906,12 @@ button:focus-visible {
 .about-cta { margin-top: 48px; }
 
 /* ── Responsive ── */
+@media (max-width: 1150px) {
+  .navbar { padding: 0 24px; }
+  .nav-links a { padding: 0 12px; font-size: 0.82rem; }
+  .books-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; }
   .hero-right { display: none; }
@@ -824,7 +939,8 @@ button:focus-visible {
     width: 100%;
   }
   .hamburger { display: flex; }
-  .lang-dropdown { display: none; }
+  .lang-dropdown { margin-right: 12px; }
+  .lang-btn .lang-name { display: none; }
   .hero-left { padding: 16px 20px; }
   .series-intro { padding: 36px 20px; }
   .books-section { padding: 32px 20px; }
@@ -843,8 +959,17 @@ button:focus-visible {
   .faq-section { padding: 44px 20px 52px; }
 }
 
+@media (max-width: 560px) {
+  .books-grid.single .book-card { flex-direction: column; }
+  .books-grid.single .book-cover { flex: none; border-right: 0; border-bottom: 3px solid var(--black); }
+  .books-grid.single .book-title { font-size: 1.2rem; }
+}
+
 @media (max-width: 480px) {
   .navbar { padding: 0 16px; }
+  .nav-brand { font-size: 1.35rem; gap: 8px; min-width: 0; }
+  .nav-brand-logo { width: 34px; height: 34px; }
+  .lang-dropdown { margin-right: 8px; }
   .books-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
   .hero-title { font-size: 3rem; }
   .chapters-grid { grid-template-columns: 1fr; }

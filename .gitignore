@@ -4,3 +4,5 @@ CountryBallsGoldenEra/CountryBallsGoldenEra-Interior.pdf
 # Local dev / tooling
 .claude/
 *.zip
+~$*
+__pycache__/
