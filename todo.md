@@ -2,8 +2,9 @@
 
 ## Google Search Console
 - [x] Submit sitemap: `https://www.hydra-comix.com/sitemap.xml` ✓ done 2026-05-10
-- [ ] Verify site ownership for `https://www.hydra-comix.com` (HTML meta tag method recommended)
-- [ ] Check **Indexing → Pages** after a day or two for crawl errors and indexed page count
+- [x] Site ownership verified — Domain property `hydra-comix.com` + URL property `https://www.hydra-comix.com/`
+- [x] Resubmitted sitemap after the multi-language launch (27 pages) + requested indexing for the 8 language home pages ✓ done 2026-10-21
+- [ ] Early November 2026: check **Indexing → Pages** that the `/it/ /es/ /fr/ /de/ /da/ /no/ /fi/ /sv/` pages are indexed and there are no errors
 
 ## Amazon Author Central
 - [x] ~~Add website URL to David's Author Central profile~~ — Amazon no longer allows website URLs in Author Central profiles (policy change 2026). Replaced by alternatives below.

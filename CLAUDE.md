@@ -18,7 +18,7 @@ A static website for **HydraComix** — a children's comic book series by David 
 - Edit the workbook with Excel closed before building (the user edits it too — never regenerate/overwrite it without diffing against a fresh copy first).
 - `site.js` only handles the language menu and mobile menu.
 
-Delivery plan (Oct 2026): Phase 1 build system ✓ · Phase 2 Colouring / Comic sections (`#colouring`, `#comics`), edition flag row, "English edition" tag, NEW badge ✓ — *Country Balls Titans* waits only for its cover (Golden Era tab kept; Golden Era stays the home hero for now) · Phase 3 publish IT, ES, FR, DE, DA, NO, FI, SV — all 8 translated (Oct 21), mobile language switcher done; remaining step is setting *Site status* = `Live` · Phase 4 QA + publish.
+Multi-language redesign shipped 2026-10-21: 9 Live languages, Colouring / Comic sections (`#colouring`, `#comics`), edition flag chips (SVG flags in `assets/images/flags/`), "English edition" tag, NEW badge, Titans, "Also in Golden Era" ribbons, mobile language switcher. All 9 colouring book editions live (SV since 2026-10-23). Golden Era tab kept; Golden Era stays the home hero. Orange cells in the workbook = Claude-written translations awaiting native review.
 
 Verify layout with headless Edge (`msedge --headless=new --screenshot=… --window-size=…`); it can't go narrower than ~500px, so check phone width by screenshotting a page that embeds the site in a 390px `<iframe>`. Windows shows flag emoji as two letters (GB, IT…) — expected.
 
@@ -128,7 +128,7 @@ English pages use `https://www.amazon.co.uk/dp/<ASIN>/`; other languages use the
 See `todo.md` for the full action list. Summary:
 - No author portrait on `about.html` yet (optional)
 - `all-about-country-balls.txt` is empty — content not yet written
-- Workbook yellow cells: Titans cover + description, colouring book edition titles/links/covers, translations
+- Orange workbook cells: translations to be checked by a native speaker
 
 ## Git notes
 
