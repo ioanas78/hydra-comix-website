@@ -436,7 +436,8 @@ a.lang-option { text-decoration: none; }
 }
 
 /* ── Book categories (Colouring / Comics) ── */
-.books-category { scroll-margin-top: calc(var(--nav-h) + 16px); }
+.books-category,
+.book-card { scroll-margin-top: calc(var(--nav-h) + 16px); }
 .books-category + .books-category {
   margin-top: 56px;
   padding-top: 40px;
@@ -558,8 +559,29 @@ a.edition-flag:hover { border-color: var(--black); transform: translateY(-1px); 
   padding: 6px 8px;
   transition: background 0.15s, color 0.15s;
 }
-.collected-ribbon::after { content: " ➜"; }
-.collected-ribbon:hover { background: var(--yellow); color: var(--black); }
+a.collected-ribbon::after { content: " ➜"; }
+a.collected-ribbon:hover { background: var(--yellow); color: var(--black); }
+
+/* "Includes:" mini covers on a collection's card (Golden Era) */
+.collection-books-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--gray-text);
+  margin-bottom: 4px;
+}
+.collection-books-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  max-width: 220px;
+}
+.collection-books-row a {
+  border: 2px solid var(--black);
+  transition: transform 0.1s, border-color 0.15s;
+}
+.collection-books-row a:hover { border-color: var(--pink); transform: translateY(-2px); }
+.collection-books-row img { display: block; width: 100%; height: auto; }
 
 .book-card.is-new .featured-badge {
   background: var(--yellow);

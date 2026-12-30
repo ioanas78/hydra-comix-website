@@ -495,12 +495,46 @@ def collected_ribbon(ctx, v):
     return f'\n          <a class="collected-ribbon" href="#{h(cid)}">{text}</a>'
 
 
+def collected_books(ctx, v):
+    """Views of the Live books whose 'Collected in' (Books sheet) points at this book."""
+    members = [ctx.site.book_view(b, ctx.code) for b in ctx.site.books
+               if b["collected_in"] == v["id"] and b["status"] == "Live"]
+    return [m for m in members if m["size"]]
+
+
+def collection_ribbon(ctx, v, members):
+    """'3 books in 1' ribbon on the cover of a collection."""
+    if not members:
+        return ""
+    text = h(ctx.t("books.collectionRibbon", n=len(members)))
+    page = v["book"]["page"]
+    if page:
+        return f'\n          <a class="collected-ribbon" href="{ctx.href(page)}">{text}</a>'
+    return f'\n          <span class="collected-ribbon">{text}</span>'
+
+
+def collection_covers(ctx, members):
+    """'Includes:' row of mini covers linking to the cards of the collected books."""
+    if not members:
+        return ""
+    items = "".join(f"""
+              <a href="#{h(m['id'])}" title="{h(m['title'])}" lang="{m['lang']}"><img src="{ctx.asset(m['cover'])}" alt="{h(m['title'])}" width="{m['size'][0]}" height="{m['size'][1]}" loading="lazy" decoding="async" /></a>"""
+                    for m in members)
+    return f"""
+          <div class="collection-books">
+            <span class="collection-books-label">{h(ctx.t('books.collectionIncludes'))}</span>
+            <div class="collection-books-row">{items}
+            </div>
+          </div>"""
+
+
 def book_card(ctx, v):
     w, hgt = v["size"]
+    members = collected_books(ctx, v)
     badge_key = v["book"]["badge"]
-    card_class = BADGE_CLASS.get(badge_key, "featured") if badge_key else ""
+    card_class = BADGE_CLASS.get(badge_key, "featured") if badge_key else "featured" if members else ""
     badge = f'\n          <span class="featured-badge">{h(v["badge"])}</span>' if v["badge"] else ""
-    badge += collected_ribbon(ctx, v)
+    badge += collected_ribbon(ctx, v) + collection_ribbon(ctx, v, members)
     tag = (f'\n          <span class="edition-tag">{h(ctx.t("books.englishEdition"))}</span>'
            if v["lang"] != ctx.code and v["id"] not in ctx.site.edition_books else "")
     return f"""
@@ -511,7 +545,7 @@ def book_card(ctx, v):
         </div>
         <div class="book-body">{tag}
           <h3 class="book-title" lang="{v['lang']}">{h(v['title'])}</h3>
-          <p class="book-desc">{rich(v['desc'])}</p>{edition_flags(ctx, v)}
+          <p class="book-desc">{rich(v['desc'])}</p>{collection_covers(ctx, members)}{edition_flags(ctx, v)}
           <a class="btn-amazon"
              href="{h(v['link'])}"
              target="_blank" rel="noopener">
